@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "soul=false": {
+      "model": "tsurugi:block/tsurugi_vessel"
+    },
+    "soul=true": {
+      "model": "tsurugi:block/tsurugi_vessel_soul"
+    }
+  }
+}

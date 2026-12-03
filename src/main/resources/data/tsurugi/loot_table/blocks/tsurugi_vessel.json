@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:alternatives",
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "tsurugi:tsurugi_vessel_soul",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "tsurugi:tsurugi_vessel",
+                  "properties": {
+                    "soul": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "tsurugi:tsurugi_vessel"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
